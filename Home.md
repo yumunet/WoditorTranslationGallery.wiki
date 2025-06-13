@@ -1,0 +1,1 @@
+Tips for translating WOLF RPG Editor (Woditor/WRPGE).
