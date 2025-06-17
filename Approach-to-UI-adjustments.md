@@ -30,3 +30,5 @@ Also, consider shortening the translated text itself.
 The command insertion window is based on dialog box 204, and the dialog boxes for each command are incorporated into it.
 
 To change the size of the insertion window, resize dialog box 204 and its control 1624, and then resize the dialog boxes for each command to the same size (otherwise, gray margins will be displayed).
+
+For the dialog box IDs of the command insertion windows, see [[Dialog box list#commands]].
