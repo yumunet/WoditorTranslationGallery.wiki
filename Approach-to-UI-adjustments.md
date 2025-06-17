@@ -1,5 +1,7 @@
 This page provides advice and tips on UI adjustments.
 
+I strongly recommend using Visual Studio to edit dialog boxes: [[Edit-dialog-boxes-with-Visual-Studio]]
+
 ## Advice
 
 The most important thing when adjusting the UI is to preserve the original UI design as much as possible.
