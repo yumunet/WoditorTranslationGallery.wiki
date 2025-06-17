@@ -33,7 +33,7 @@ Install Visual Studio.
 1. Download the installer from https://visualstudio.microsoft.com/ .
 2. Run the installer and proceed.
 3. Click **Desktop development with C++** to check it.  
-    <img src="https://github.com/user-attachments/assets/9d9f209c-b3a3-43e8-a147-3c2ac5f1797f" width="50%" />
+  ![Visual Studio Installer](https://github.com/user-attachments/assets/9d9f209c-b3a3-43e8-a147-3c2ac5f1797f)
 4. Select **Install**.
 5. Once the installation is complete, the **Sign in to Visual Studio** window will be displayed. You can either sign in or skip.
 6. Click **Start Visual Studio**.
@@ -44,7 +44,7 @@ Here is how to actually edit the dialog boxes.
 
 1. Launch Visual Studio.
 2. Click **Continue without code**.  
-    <img src="https://github.com/user-attachments/assets/b6b140a6-4367-42f7-a609-e00c55b96463" width="50%" />
+  ![Continue without code](https://github.com/user-attachments/assets/c86a6e3b-baef-4d7c-8aaa-e1c7b831dd54)
 3. Drag and drop Editor.Lang.dll.
 4. Open the dialog box to edit from **Dialog**.  
   ![Select dialog box](https://github.com/user-attachments/assets/9a2570aa-8f94-4b32-8e09-95cd5102c589)
