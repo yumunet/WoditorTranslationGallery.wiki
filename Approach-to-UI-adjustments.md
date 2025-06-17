@@ -1,6 +1,6 @@
 This page provides advice and tips on UI adjustments.
 
-I strongly recommend using Visual Studio to edit dialog boxes: [[Edit-dialog-boxes-with-Visual-Studio]]
+I strongly recommend using Visual Studio to edit dialog boxes: [[Edit dialog boxes with Visual Studio]]
 
 ## Advice
 
