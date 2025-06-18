@@ -30,7 +30,7 @@ For translations of command names, see [[Dialog box list#commands]].
 |ピクセル補正値|Pixel offset|This refers to the amount shifted by the effects command "pixel movement."|
 |座標|Position|The literal translation is "coordinate," but this often simply refers to location.|
 |精密座標|Precise position|This refers to the position in 0.5 units.|
-|実行条件|Run type|Map/Common Event option. The literal translation is "Execution condition," but it's difficult to understand because there is a "condition" function.|
+|起動条件|Run type|Map/Common Event option. The literal translation is "Run condition," but it's confusing because there is a "condition" function.|
 |ゲーム画面サイズ|Screen resolution|Game setting. The literal translation is "Game screen size," but it's redundant.|
 |タイル設定|Tileset settings|This refers to the settings for the entire tileset. The literal translation is "Tile settings," but it's inaccurate.|
 |タイプ設定|Type definition|"Type settings" is not incorrect, but "Type definition" was used to match the wording of the "Define" button.|
