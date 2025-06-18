@@ -6,7 +6,9 @@
   - [[Edit dialog boxes with Visual Studio]]
   - [[Dialog box list]]
 - [[Change font]]
+- [[Command coloring rules]]
 
 ## Translation
 
 - [[Glossary]]
+- [[Points to note about StringTable]]
