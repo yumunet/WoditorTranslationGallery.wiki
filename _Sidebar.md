@@ -12,3 +12,5 @@
 
 - [[Glossary]]
 - [[Points to note about StringTable]]
+- [[System variable translation]]
+- [[SystemValue_Language in Editor.ini]]
