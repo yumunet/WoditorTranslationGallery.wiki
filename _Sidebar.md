@@ -1,4 +1,3 @@
-
 [[Home]]
 
 ## UI
@@ -9,3 +8,5 @@
 - [[Change font]]
 
 ## Translation
+
+- [[Glossary]]
