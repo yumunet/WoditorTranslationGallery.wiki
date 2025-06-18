@@ -1,4 +1,6 @@
 
+[[Home]]
+
 ## UI
 
 - [[Approach to UI adjustments]]
