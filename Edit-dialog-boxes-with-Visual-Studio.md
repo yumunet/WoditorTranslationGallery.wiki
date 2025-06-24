@@ -3,7 +3,7 @@ This page explains how to edit dialog boxes with Visual Studio (the development 
 ## Why Visual Studio?
 
 Resource Hacker and RisohEditor are well-known dialog editors, but both have a major drawback.
-That is, they ca'nt edit in dialog units.
+That is, they can't edit in dialog units.
 
 The units for control size and position are dialog units (DLU), not pixels.
 
@@ -15,9 +15,9 @@ Most dialog boxes in WOLF RPG Editor use the 9-point Tahoma font. The specified 
 
 In Resource Hacker and RisohEditor, when you press the arrow keys to change the size and position, the values don't change in dialog units. (They probably change in pixel units and are converted to dialog units.)
 This causes the position and size to differ from what is expected, resulting in unintended collisions between controls and uneven alignment.
-This isn't a big problem when adjusting a few controls, but it is quite troublesome and inefficient when editing the entire dialog box.
+This isn't a big problem when adjusting a few controls, but it's quite troublesome and inefficient when editing the entire dialog box.
 
-In addition, in Resource Hacker, you cannot select overlapping controls such as those within a group box by clicking on them (instead, you end up selecting the group box itself), and there is a critical bug that sometimes causes the extended styles to be deleted.
+In addition, in Resource Hacker, you can't select overlapping controls such as those within a group box by clicking on them (instead, you end up selecting the group box itself), and there's a critical bug that sometimes causes the extended styles to be deleted.
 
 ### Advantages of Visual Studio
 
@@ -100,4 +100,4 @@ In that case, open the edited dialog box in ResourceHacker and change the `DIALO
 
 When merging into the code, open Editor.Lang.dll with ResourceHacker and simply copy and paste the resources of the edited dialog boxes into the appropriate locations.
 
-If you have edited many dialog boxes, it is convenient to output the entire Dialog resource by selecting **Action** > **Save [ Dialog ] group to an RC file**.
+If you have edited many dialog boxes, it's convenient to output the entire Dialog resource by selecting **Action** > **Save [ Dialog ] group to an RC file**.
