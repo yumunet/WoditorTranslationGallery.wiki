@@ -13,13 +13,13 @@ If you change this carelessly, the UI will become difficult to understand.
 
 Basically, follow the steps below to make adjustments:
 
-1. Use the space around the control to widen the width as much as possible.
-2. If that is not enough, calculate the amount needed, widen the dialog box by that amount, and shift the controls on the right side of the expanded control to the right by the same amount.
+1. Use the space around the control to widen its width as much as possible.
+2. If that's not enough, calculate the amount needed, widen the dialog box by that amount, and shift the controls on the right side of the expanded control to the right by the same amount.
 3. If the dialog box becomes too wide or the UI balance is poor:
-    1. If it is a button or check box, consider making it multi-line.
+    1. If it's a button or check box, consider making it multi-line.
     2. Consider whether controls arranged horizontally can be rearranged vertically.
 
-Regarding 3-2, the effect command insertion window in the English version is a good example:
+Regarding 3-2, the Effects command insertion window in the English version is a good example:
 
 ![Effects comparison](https://github.com/user-attachments/assets/5660dbe1-546d-4392-8d46-60f01d92cd98)
 
