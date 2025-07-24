@@ -4,7 +4,7 @@ This page provides the list of dialog box resources in WOLF RPG Editor.
 
 ## All
 
-| ID | Caption (ja) | Caption (en) | Used? |
+| ID | Caption (ja) | Caption (en) | In Use? |
 | :- |  :- |  :- | :-: |
 |**100**|バージョン情報 |Version Information|✅|
 |**102**|文章の表示|Show Message|✅|
@@ -94,6 +94,6 @@ This page provides the list of dialog box resources in WOLF RPG Editor.
 | **19** | 161 | ダウンロード                                          | Download                                                  |
 | **20** | 223 | プロ版機能                                            | Pro Features                                              |
 
-**Image of colored text:**
+**Colored version (image):**
 
 ![Commands](https://github.com/user-attachments/assets/cbd4b5c1-b4fb-4fef-8b31-0d70903625b3)
