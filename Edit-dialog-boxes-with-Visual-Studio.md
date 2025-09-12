@@ -1,11 +1,11 @@
-This page explains how to edit dialog boxes with Visual Studio (the development environment for WOLF RPG Editor).
+This page explains how to edit dialog boxes with Visual Studio (used in developing WOLF RPG Editor).
 
 ## Why Visual Studio?
 
 Resource Hacker and RisohEditor are well-known dialog editors, but both have a major drawback.
-That is, they can't edit in dialog units.
+**That is, they can't edit in dialog units.**
 
-The units for control size and position are dialog units (DLU), not pixels.
+The units for control size and position are dialog units (DLUs), not pixels.
 
 > A DLU is based on the size of the dialog box font, normally 8-point MS Shell Dlg. A horizontal DLU is the average width of the dialog box font divided by four. A vertical DLU is the average height of the font divided by 8.
 > — [How To: Layout Controls (C++) | Microsoft Learn](https://learn.microsoft.com/en-us/cpp/windows/arrangement-of-controls-on-dialog-boxes?view=msvc-170)
@@ -15,14 +15,14 @@ Most dialog boxes in WOLF RPG Editor use the 9-point Tahoma font. The specified 
 
 In Resource Hacker and RisohEditor, when you press the arrow keys to change the size and position, the values don't change in dialog units. (They probably change in pixel units and are converted to dialog units.)
 This causes the position and size to differ from what is expected, resulting in unintended collisions between controls and uneven alignment.
-This isn't a big problem when adjusting a few controls, but it's quite troublesome and inefficient when editing the entire dialog box.
+This isn't a big problem when adjusting a few controls, but it's quite troublesome and inefficient when editing an entire dialog box.
 
 In addition, in Resource Hacker, you can't select overlapping controls such as those within a group box by clicking on them (instead, you end up selecting the group box itself), and there's a critical bug that sometimes causes the extended styles to be deleted.
 
 ### Advantages of Visual Studio
 
-In Visual Studio, you can edit in dialog units, and you can select the control you clicked even within a group box.
-Of course, the extended styles are never deleted, and it is very stable.
+In Visual Studio, you can edit in dialog units, and you can select a control even it's within a group box.
+Of course, the extended styles are never deleted, and Visual Studio is very stable.
 
 Also, you can undo edits.
 
@@ -31,7 +31,7 @@ Also, you can undo edits.
 Install Visual Studio.
 
 1. Download the installer from https://visualstudio.microsoft.com/ .
-2. Run the installer and proceed.
+2. Run the installer and proceed with the installation.
 3. Click **Desktop development with C++** to check it.  
   ![Visual Studio Installer](https://github.com/user-attachments/assets/9d9f209c-b3a3-43e8-a147-3c2ac5f1797f)
 4. Select **Install**.
@@ -55,13 +55,12 @@ Here is how to actually edit the dialog boxes.
 
 Mainly do the following.
 
-- Left-click to select a control.
-- Multiple selection
-  - Ctrl+Click to select the controls as the *dominant control*.
-  - Shift+Click to select/deselect the controls.
-  - Mouse drag to select all controls within the range.
-- Arrow keys to move the control.
-- Shift+Arrow keys to resize the control. (Multiple selections aren't allowed. Use the buttons described below.)
+- **Left-click**: Select a control.
+- **Ctrl+Click**: Select controls as the *dominant control*.
+- **Shift+Click**: Select/deselect controls.
+- **Click and drag**: Select all controls within the selection area.
+- **Arrow keys**: Move the selected controls.
+- **Shift+Arrow keys**: Resize the selected control. (Multiple selections aren't allowed. To resize multiple controls, use the buttons described later.)
 
 The position and size are displayed in the lower right corner, so adjust while looking at these values.
 (For example, when you extend the width of a control by 10, the controls to its right should also be shifted by 10. Of course, considering the margin, it isn't necessary for the values to be exactly the same.)
@@ -71,7 +70,7 @@ The position and size are displayed in the lower right corner, so adjust while l
 ### Align or make same size
 
 You can align and resize multiple controls using the buttons at the top.
-When doing so, the position and size of the dominant control highlighted by the black squares will be used as a reference. (To change the dominant control, press Ctrl+Click.)
+When doing so, the position and size of the dominant control highlighted by the black squares will be used as a reference. (To change the dominant control, use Ctrl+Click.)
 
 ![Top buttons](https://github.com/user-attachments/assets/9b5d01c9-cb7e-4c3e-800f-9301d03fa946)
 
@@ -88,9 +87,10 @@ The following two styles are often used:
 
 ### Points to note
 
-Some dialog boxes, such as ID 188, become DIALOG resources from DIALOGEX when saved, causing the dialog units to change and the window to shrink.
+When saving certain dialog boxes such as ID 188, they change from a DIALOGEX resource to a DIALOG resource.
+This causes their dialog units to change, resulting in the dialog boxes becoming smaller.
 
-(It seems that if no extended styles are used, Visual Studio automatically changes the dialog box to a DIALOG resource. The DS_SHELLFONT style only works with DIALOGEX resource, so the font will change.)
+(It seems that if no extended styles are used, Visual Studio automatically changes a dialog box to a DIALOG resource. The DS_SHELLFONT style only works with a DIALOGEX resource, so the font will change.)
 
 In that case, open the edited dialog box in ResourceHacker and change the `DIALOG` to `DIALOGEX`.
 
