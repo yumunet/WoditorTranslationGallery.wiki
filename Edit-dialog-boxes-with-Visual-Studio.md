@@ -45,10 +45,10 @@ Here is how to actually edit the dialog boxes.
 1. Launch Visual Studio.
 2. Click **Continue without code**.  
   ![Continue without code](https://github.com/user-attachments/assets/c86a6e3b-baef-4d7c-8aaa-e1c7b831dd54)
-3. Drag and drop Editor.Lang.dll.
-4. Open the dialog box to edit from **Dialog**.  
+3. Drag and drop the Editor.Lang.dll file.
+4. Open a dialog box to edit from **Dialog**.  
   ![Select dialog box](https://github.com/user-attachments/assets/9a2570aa-8f94-4b32-8e09-95cd5102c589)
-5. Edit dialog box. (Details below)
+5. Edit the dialog box. (Details are described later)
 6. Save changes by pressing Ctrl+S.
 
 ### Basic editing
