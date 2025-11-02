@@ -1,6 +1,6 @@
 This page provides the list of dialog box resources in WOLF RPG Editor.
 
-*The English translation is as of commit [4e109b74a91845d0d6041da6ff98ab65fee9cfd7](https://github.com/WoditorTrans2000/WoditorTranslationGallery/commit/4e109b74a91845d0d6041da6ff98ab65fee9cfd7).
+*The English translation is as of commit [f527975a52a6a940a3d8d2ab07f550cfe33d0d0f](https://github.com/WoditorTrans2000/WoditorTranslationGallery/commit/f527975a52a6a940a3d8d2ab07f550cfe33d0d0f).
 
 ## All
 
@@ -38,7 +38,7 @@ This page provides the list of dialog box resources in WOLF RPG Editor.
 |**164**|ゲームの基本設定|Basic Game Settings|✅|
 |**165**|複数保存|Save Multiple|✅|
 |**166**|マップファイル名の指定|Specify Map Filename|❌️|
-|**167**|パーティ画像|Party Images|✅|
+|**167**|パーティ画像|Party Sprites|✅|
 |**168**|データ内容の特殊設定|Special Data Specification|✅|
 |**170**|ゲームデータの作成|Create Game Data|✅|
 |**171**|処理中です|Processing|✅|
@@ -63,7 +63,7 @@ This page provides the list of dialog box resources in WOLF RPG Editor.
 |**226**|プロテクト用キーの設定|Set Protection Key|✅|
 |**227**|【Ver2以前のWOLF RPGエディターをご利用だった方へ】　最初にファイルのコンバートを行います|[For Users of WOLF RPG Editor 2 or Earlier]  Convert Files First|✅|
 |**228**|新規データの作成|Create New Data|✅|
-|**229**|仕様変更情報|Behavior Change History|✅|
+|**229**|仕様変更情報|Behavior Change Log|✅|
 |**1676**|ファイル個別暗号化(.wolfx) [プロ版専用]|Encrypt Files Individually (.wolfx) [Pro Only]|✅|
 |**1677**|タスクリスト|Task List|✅|
 |**30721**|New|New|❌️|
@@ -86,7 +86,7 @@ This page provides the list of dialog box resources in WOLF RPG Editor.
 | **11** 🟨 | 159 | エフェクト     | Effects            |
 | **12** 🟨 | 149 | サウンド       | Sound              |
 | **13** 🟪 | 155 | ｾｰﾌﾞ・ﾛｰﾄﾞ操作 | Save/Load          |
-| **14** 🟨 | 167 | パーティ画像   | Party Images       |
+| **14** 🟨 | 167 | パーティ画像   | Party Sprites      |
 | **15** 🟨 | 179 | チップ処理     | Tile Management    |
 | **16** ⬛️ | 150 | 場所移動       | Transfer           |
 | **17** ⬛️ | 151 | イベント制御   | Event Control      |
