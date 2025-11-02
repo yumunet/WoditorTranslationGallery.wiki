@@ -14,7 +14,7 @@ For translations of command names, see [[Dialog box list#commands]].
 |ゲームの基本設定|Basic Game Settings|Also known simply as "Game settings."|
 |表示形式|Blend Mode|An option for the Picture command. The literal translation is "Display type."|
 |文字コード|Character Encoding|Such as UTF-8 and Shift-JIS. The literal translation is "Character code."|
-|キャラチップ|Character Image|The literal translation is "Character chip."|
+|キャラチップ|Character Sprite|The literal translation is "Character chip."|
 |透明|Clear|The tile in the top-left corner (the 0th tile) of a tileset.|
 |決定キー|Confirm Key|Not "OK key."|
 |復号|Decryption|Antonym of encryption. "Decoding" is incorrect.|
@@ -25,8 +25,9 @@ For translations of command names, see [[Dialog box list#commands]].
 |主人公|Leader|The lead character in the party and the player character.|
 |マップチップ|Map Tile|The literal translation is "Map chip."|
 |すり抜け|Pass-Through|An option that allows a character to pass through impassable tiles.|
-|通行設定|Passage Settings|Passability and attribute settings for each tile in a tileset. The literal translation is "Traffic settings."|
+|通行設定|Tile Settings|Passability and attribute settings for each tile in a tileset. The literal translation is "Traffic settings."|
 |ピクチャ番号|Picture ID|Not "Picture number."|
+|周波数|Pitch|A sound option. The literal translation is "Frequency."|
 |ピクセル補正値|Pixel Offset|The amount shifted in pixels by the "Pixel Movement" effect command.|
 |顔グラフィック|Portrait|A character image displayed in the message window.|
 |精密座標|Precise Position|The position in 0.5 units.|
