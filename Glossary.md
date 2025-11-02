@@ -39,4 +39,4 @@ For translations of command names, see [[Dialog box list#commands]].
 |移動アニメ|Walk Animation|The literal translation is "Moving animation."|
 |X座標|X Position|The literal translation is "X coordinate."|
 |Y座標|Y Position|The literal translation is "Y coordinate."|
-|Y列|Y Row|The Field number in the XY-array.|
+|Y列|Y Row|The Field number of XY-Array.|
