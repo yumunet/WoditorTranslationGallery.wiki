@@ -64,7 +64,7 @@ This page provides the list of dialog box resources in WOLF RPG Editor.
 |**227**|【Ver2以前のWOLF RPGエディターをご利用だった方へ】　最初にファイルのコンバートを行います|[For Users of WOLF RPG Editor 2 or Earlier]  Convert Files First|✅|
 |**228**|新規データの作成|Create New Data|✅|
 |**229**|仕様変更情報|Behavior Change Log|✅|
-|**1676**|ファイル個別暗号化(.wolfx) [プロ版専用]|Encrypt Files Individually (.wolfx) [Pro Only]|✅|
+|**1676**|ファイル個別暗号化(.wolfx) [プロ版専用]|Encrypt Individual Files (.wolfx) [Pro Only]|✅|
 |**1677**|タスクリスト|Task List|✅|
 |**30721**|New|New|❌️|
 |**30734**|-|-|❌️|
