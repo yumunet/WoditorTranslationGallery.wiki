@@ -56,7 +56,7 @@ Segoe UI<>SIZE=100<>BOLD=0<>H_OFFSET=-1<>WIDTH=110<>HEIGHT=105<>
 The actual size was confirmed by sending a WM_GETFONT message using the Windows APIs.
 If you want to check with general software, I recommend [Window Detective](https://windowdetective.sourceforge.io/).
 
-*Note that 10.4 is rounded up to 11, but 8.4 is rounded down to 8. I don't know the rules.
+Note that 10.4 is rounded up to 11, but 8.4 is rounded down to 8. I don't know the rules.
 
 | ID    | `SIZE` | `H_OFFSET` | Calculation                   | Actual Size |
 | :---- | -----: | ---------: | :---------------------------- | ----------: |
