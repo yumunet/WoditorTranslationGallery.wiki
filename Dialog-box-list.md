@@ -1,6 +1,6 @@
 This page provides the list of dialog box resources in WOLF RPG Editor.
 
-*The English translation is as of commit [f527975a52a6a940a3d8d2ab07f550cfe33d0d0f](https://github.com/WoditorTrans2000/WoditorTranslationGallery/commit/f527975a52a6a940a3d8d2ab07f550cfe33d0d0f).
+The English translation is as of commit [f527975a52a6a940a3d8d2ab07f550cfe33d0d0f](https://github.com/WoditorTrans2000/WoditorTranslationGallery/commit/f527975a52a6a940a3d8d2ab07f550cfe33d0d0f).
 
 ## All
 
