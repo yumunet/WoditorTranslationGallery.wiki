@@ -1,6 +1,6 @@
 This page provides the list of dialog box resources in WOLF RPG Editor.
 
-The English translation is as of commit [f527975a52a6a940a3d8d2ab07f550cfe33d0d0f](https://github.com/WoditorTrans2000/WoditorTranslationGallery/commit/f527975a52a6a940a3d8d2ab07f550cfe33d0d0f).
+The English translation is as of commit [9e636b92a749d4e24f15d915b3ea1362eef51ddb](https://github.com/WoditorTrans2000/WoditorTranslationGallery/commit/9e636b92a749d4e24f15d915b3ea1362eef51ddb).
 
 ## All
 
@@ -39,13 +39,13 @@ The English translation is as of commit [f527975a52a6a940a3d8d2ab07f550cfe33d0d0
 |**165**|複数保存|Save Multiple|✅|
 |**166**|マップファイル名の指定|Specify Map Filename|❌️|
 |**167**|パーティ画像|Party Sprites|✅|
-|**168**|データ内容の特殊設定|Special Data Specification|✅|
+|**168**|データ内容の特殊設定|Special Field Setting|✅|
 |**170**|ゲームデータの作成|Create Game Data|✅|
 |**171**|処理中です|Processing|✅|
 |**175**|イベント|Events|✅|
 |**176**|入力内容の設定|Define Arguments|✅|
 |**177**|【特】|[Special]|❌️|
-|**178**|自動マップ生成|Auto-Generate Map|✅|
+|**178**|自動マップ生成|Auto Generate Map|✅|
 |**179**|チップ処理|Tile Management|✅|
 |**180**|合成音声|Voice Synth|❌️|
 |**182**|マップ選択|Map Selection|✅|
@@ -61,7 +61,7 @@ The English translation is as of commit [f527975a52a6a940a3d8d2ab07f550cfe33d0d0
 |**224**|ゲームの基本設定 [Pro専用]|Basic Game Settings [Pro Only]|✅|
 |**225**|タイル画像選択|Select Tile Image|✅|
 |**226**|プロテクト用キーの設定|Set Protection Key|✅|
-|**227**|【Ver2以前のWOLF RPGエディターをご利用だった方へ】　最初にファイルのコンバートを行います|[For Users of WOLF RPG Editor 2 or Earlier]  Convert Files First|✅|
+|**227**|【Ver2以前のWOLF RPGエディターをご利用だった方へ】　最初にファイルのコンバートを行います|Convert Files from WOLF RPG Editor 2 or Earlier|✅|
 |**228**|新規データの作成|Create New Data|✅|
 |**229**|仕様変更情報|Behavior Change Log|✅|
 |**1676**|ファイル個別暗号化(.wolfx) [プロ版専用]|Encrypt Individual Files (.wolfx) [Pro Only]|✅|
