@@ -15,7 +15,7 @@ For translations of command names, see [[Dialog box list#commands]].
 |表示形式|Blend Mode|An option for the Picture command. The literal translation is "Display type."|
 |文字コード|Character Encoding|Such as UTF-8 and Shift-JIS. The literal translation is "Character code."|
 |キャラチップ|Character Sprite|The literal translation is "Character chip."|
-|透明|Clear|The tile in the top-left corner (the 0th tile) of a tileset.|
+|透明|Blank|The tile in the top-left corner (the 0th tile) of a tileset.|
 |決定キー|Confirm Key|Not "OK key."|
 |復号|Decryption|Antonym of encryption. "Decoding" is incorrect.|
 |POV十字キー|Directional Pad|The directional buttons on a gamepad. Follows Xbox terminology. Also known as "D-pad."|
