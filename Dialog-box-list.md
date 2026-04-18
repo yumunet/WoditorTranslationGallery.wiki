@@ -1,6 +1,6 @@
 This page provides the list of dialog box resources in WOLF RPG Editor.
 
-The English translation is as of commit [9e636b92a749d4e24f15d915b3ea1362eef51ddb](https://github.com/WoditorTrans2000/WoditorTranslationGallery/commit/9e636b92a749d4e24f15d915b3ea1362eef51ddb).
+Note: The English translation is as of commit [1a23a7200797406a977a8ceb2cfebe850956ea1a](https://github.com/WoditorTrans2000/WoditorTranslationGallery/commit/1a23a7200797406a977a8ceb2cfebe850956ea1a).
 
 ## All
 
@@ -31,7 +31,7 @@ The English translation is as of commit [9e636b92a749d4e24f15d915b3ea1362eef51dd
 |**156**|移動先の登録|Register Location|✅|
 |**157**|プチマニュアル|Mini Manual|❌️|
 |**158**|マップ選択|Map Selection|❌️|
-|**159**|エフェクト|Effects|✅|
+|**159**|エフェクト|Effect|✅|
 |**160**|DB操作|DB Management|✅|
 |**161**|ダウンロード|Download|✅|
 |**163**|変数操作+|Set Variable+|✅|
@@ -83,7 +83,7 @@ The English translation is as of commit [9e636b92a749d4e24f15d915b3ea1362eef51dd
 |  **8** ⬜️ | 148 | 条件(文字列)   | Condition (String) |
 |  **9** 🟥 | 209 | キー入力       | Key Input          |
 | **10** 🟨 | 146 | ピクチャ       | Picture            |
-| **11** 🟨 | 159 | エフェクト     | Effects            |
+| **11** 🟨 | 159 | エフェクト     | Effect             |
 | **12** 🟨 | 149 | サウンド       | Sound              |
 | **13** 🟪 | 155 | ｾｰﾌﾞ・ﾛｰﾄﾞ操作 | Save/Load          |
 | **14** 🟨 | 167 | パーティ画像   | Party Sprites      |
