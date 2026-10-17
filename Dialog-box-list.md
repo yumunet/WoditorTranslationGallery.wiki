@@ -1,12 +1,12 @@
 This page provides the list of dialog box resources in WOLF RPG Editor.
 
-Note: The English translation is as of commit [1a23a7200797406a977a8ceb2cfebe850956ea1a](https://github.com/WoditorTrans2000/WoditorTranslationGallery/commit/1a23a7200797406a977a8ceb2cfebe850956ea1a).
+Note: The English translation is as of commit [5d66a60](https://github.com/WoditorTrans2000/WoditorTranslationGallery/commit/5d66a6081a6be00420f8d14dde64779051c66950).
 
 ## All
 
 | ID | Caption (ja) | Caption (en) | In Use? |
 | :- |  :- |  :- | :-: |
-|**100**|バージョン情報 |About|✅|
+|**100**|バージョン情報|About|✅|
 |**102**|文章の表示|Show Message|✅|
 |**133**|マップチップ|Map Tile|✅|
 |**136**|グラフィックの選択|Select Image|✅|
@@ -53,7 +53,7 @@ Note: The English translation is as of commit [1a23a7200797406a977a8ceb2cfebe850
 |**187**|イベントコマンド検索|Command Search|✅|
 |**188**|情報確認|Common Event Self Variable List|✅|
 |**203**|変数呼出値 / 特殊文字一覧|Variable Reference/Special Characters Index|❌️|
-|**204**|イベントコマンド挿入ウィンドウ|Command Insertion Window|✅|
+|**204**|イベントコマンド挿入ウィンドウ|Command Window|✅|
 |**209**|キー入力|Key Input|✅|
 |**214**|エディターオプション|Editor Options|✅|
 |**222**|起動中です、しばらくお待ち下さい...|Starting up. Please wait...|✅|
@@ -66,6 +66,11 @@ Note: The English translation is as of commit [1a23a7200797406a977a8ceb2cfebe850
 |**229**|仕様変更情報|Behavior Change Log|✅|
 |**1676**|ファイル個別暗号化(.wolfx) [プロ版専用]|Encrypt Individual Files (.wolfx) [Pro Only]|✅|
 |**1677**|タスクリスト|Task List|✅|
+|**1678**|スタートガイド|Start Guide|✅|
+|**1692**|テキスト比較|Text Comparison|✅|
+|**1693**|MCPサーバー切替画面|MCP Server|❌️|
+|**1697**|MCP変更履歴/復元|MCP Change History / Restore|❌️|
+|**1698**|検索結果一覧　※ダブルクリックでその行へジャンプ|Search Results (Double-click to jump to that line)|✅|
 |**30721**|New|New|❌️|
 |**30734**|-|-|❌️|
 
