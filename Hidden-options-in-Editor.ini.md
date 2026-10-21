@@ -10,7 +10,9 @@ CommandViewType=1
 
 Since the word order of these command texts cannot be changed through translation, this setting can make them easier to understand in languages such as English.
 
-<img width="767" height="340" alt="Comparison of command text with CommandViewType off and on" src="https://github.com/user-attachments/assets/8238606c-8720-4555-a231-db75aef14775" />
+|Off|On|
+|-|-|
+|<img width="373" height="396" alt="off" src="https://github.com/user-attachments/assets/398d28a5-02a9-461c-8a19-d2cc50e8fb5b" />|<img width="373" height="396" alt="on" src="https://github.com/user-attachments/assets/61ab05f3-ab7a-4da6-9937-ea2e65c30b6e" />|
 
 ## SystemValue_Language
 
