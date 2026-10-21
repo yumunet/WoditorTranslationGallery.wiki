@@ -9,15 +9,15 @@ However, changing the font also changes the dialog units (DLUs), which affects t
 
 ## Versions 3.500 to 3.599
 
-Version 3.500 added font settings to the editor options, but the only available fonts were Meiryo UI and MS UI Gothic.
+Version 3.500 added font settings to the editor options, but the only available fonts were Meiryo UI and MS UI Gothic. From this version onward, changing `FONT` in a dialog box resource only affects the dialog units, not the displayed font.
+
 Since Meiryo UI falls back to MS UI Gothic in non-Japanese environments, the text appears small and jagged. This makes these versions difficult to use for translation.
 
 ## Version 3.600 or later
 
-Version 3.600 added Segoe UI and made it possible to customize fonts through resource strings.
-From this version onward, changing `FONT` in a dialog box resource only affects the dialog units, not the displayed font.
+Version 3.600 added Segoe UI to the editor options and made it possible to customize fonts through resource strings.
 
-Segoe UI was added as an option in version 3.600. However, the Medium setting uses a 10-point font, which is too small to read comfortably. The Large setting uses a 12-point font, but it also scales up the UI.
+Segoe UI is a good choice for English and many other languages. However, the Medium setting uses a 10-point font, which is too small to read comfortably. The Large setting uses a 12-point font, but it also scales up the UI.
 In the English version, I increased the Medium font size to 12 pt.
 
 The font settings in the editor options (names translated from Japanese for readability) and their resource strings are listed below.
