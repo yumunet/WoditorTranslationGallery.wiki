@@ -2,7 +2,7 @@ This page explains known UI issues in WOLF RPG Editor.
 
 All of these issues have been reported in the official bug report thread and may be fixed in future updates.
 
-## Edit Event Command window shrinks in non-Japanese Windows environments
+## Edit Event Command window shrinks in non-Japanese environments
 
 The Edit Event Command window appears when you edit a command in the Map or Common Event Editor.
 However, this window becomes smaller in non-Japanese Windows environments.
