@@ -1,3 +1,3 @@
-This wiki provides tips on translating WOLF RPG Editor (Woditor/WRPGE).
+This wiki is a guide to translating WOLF RPG Editor (Woditor/WRPGE).
 
 Start with [[Get started]].
