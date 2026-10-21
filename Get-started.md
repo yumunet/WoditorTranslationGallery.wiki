@@ -5,8 +5,8 @@ This page covers translating Editor.exe. Translating Game.exe is not officially 
 
 ## Basics
 
-You can translate Editor.exe using the officially provided translation files (Editor.Lang.dll and two .txt files).
-Download them from: https://silversecond.com/WolfRPGEditor/Download.shtml#dll
+You can translate Editor.exe using the officially provided translation files (Editor.Lang.dll and two .txt files).  
+Download: https://silversecond.com/WolfRPGEditor/Download.shtml#dll
 
 The package contains three files:
 
@@ -14,7 +14,7 @@ The package contains three files:
 - Editor.Lang.SystemString.txt: Translation file for System String names
 - Editor.Lang.SystemValue.txt: Translation file for System Variable names
 
-Most of the translation work is done by editing Editor.Lang.dll with a tool such as Resource Hacker.
+Most of the translation work is done by editing Editor.Lang.dll with a tool such as Resource Hacker.  
 Download: https://www.angusj.com/resourcehacker/
 
 To apply the translations, place the translated files in the same folder as Editor.exe.
