@@ -15,3 +15,4 @@
   - [[Dialog box list]]
 - [[Change the UI font]]
 - [[Command coloring rules]]
+- [[Known issues]]
