@@ -1,11 +1,11 @@
-This page explains the rules for how commands are colored.
+This page explains how command colors are determined.
 
-## Command texts
+## Command text
 
-The color of the command text is determined by whether it starts with strings (IDs 10008-10056 and 11589) in the StringTable resource.
+The color of command text depends on whether it starts with one of the specified strings in the StringTable resource (IDs 10008-10056 and 11589).
 
-For example, string ID 10013 is "■変数操作" (Set Variable), so command texts starting with "■変数操作" will be displayed in red.
+For example, string ID 10013 is "■変数操作" (Set Variable), so command text starting with "■変数操作" is displayed in red.
 
-## Commands insertion
+## Command list
 
-The color of the command list on the left side of the command insertion window is determined by whether it starts with strings (ID 10057-10072) in the StringTable resource.
+The command list on the left side of the Command Window uses the same rule, but with strings from StringTable (IDs 10057-10072).
