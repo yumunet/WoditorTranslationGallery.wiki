@@ -69,6 +69,7 @@ This page lists the terms used in the English translation of WOLF RPG Editor.
 | 自動実行 | Autorun | A trigger type. |
 | 並列実行 | Parallel Process | A trigger type. |
 | イベントコマンド | Event Command | A command used in Map and Common Events. |
+| コマンド文 | Command Text | The text displayed for commands in the Map and Common Event windows. |
 | コマンド挿入ウィンドウ | Command Window | A window for inserting commands into Map and Common Events. |
 | 条件分岐 | Condition | Refers to the Condition (Number) and Condition (String) commands. |
 | 分岐 | Case | One of the branches in a Condition (Number) or Condition (String) command. |
