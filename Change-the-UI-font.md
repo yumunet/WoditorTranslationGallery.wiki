@@ -11,16 +11,17 @@ However, changing the font also changes the dialog units (DLUs), which affects t
 
 Version 3.500 added font settings to the editor options, but the only available fonts were Meiryo UI and MS UI Gothic. From this version onward, changing `FONT` in a dialog box resource only affects the dialog units, not the displayed font.
 
-Since Meiryo UI falls back to MS UI Gothic in non-Japanese environments, the text appears small and jagged. This makes these versions difficult to use for translation.
+In non-Japanese environments, text appears small and jagged because Meiryo UI falls back to MS UI Gothic. This makes these versions difficult to use for translation.
 
 ## Version 3.600 or later
 
 Version 3.600 added Segoe UI to the editor options and made it possible to customize fonts through resource strings.
 
-Segoe UI is a good choice for English and many other languages. However, at 96 DPI, the Medium setting uses a 7.5-point font, which is too small to read comfortably. The Large setting uses a 9-point font, but it also scales up the UI.
-In the English version, I increased the Medium font size to 9 pt at 96 DPI.
+Segoe UI is a good choice for English and many other languages. However, at 96 DPI (100% Windows display scaling), the Medium setting uses a 7.5-point font, which is too small to read comfortably. The Large setting uses a 9-point font. Both settings also scale up the UI.
 
-The font settings in the editor options (names translated from Japanese for readability) and their resource strings are listed below.
+In the English version, I increased the Medium font size to 9 pt.
+
+The table below lists the editor's font settings (as named in the English version) and their corresponding resource strings.
 
 | Font Setting                 | ID    | String                                                             |
 | :--------------------------- | :---- | :----------------------------------------------------------------- |
@@ -39,7 +40,7 @@ The font settings in the editor options (names translated from Japanese for read
 
 ### Syntax
 
-For example, here is the string for ID 57638:
+For example, here is the string for Segoe UI (Large), ID 57638:
 
 ```text
 Segoe UI<>SIZE=100<>BOLD=0<>H_OFFSET=-1<>WIDTH=110<>HEIGHT=105<>
@@ -47,36 +48,45 @@ Segoe UI<>SIZE=100<>BOLD=0<>H_OFFSET=-1<>WIDTH=110<>HEIGHT=105<>
 
 - Font name: The text before the first `<>`.
 - `<>`: Separates parameters.
-- `SIZE`: Font height as a percentage of the base height (13 by default, adjusted by `H_OFFSET`).
+- `SIZE`: Font size in tenths of a point. For example, `SIZE=87` requests 8.7 pt.
 - `BOLD`: Set to `1` to make the font bold.
-- `H_OFFSET`: Adjusts the base font height. For example, `H_OFFSET=-1` changes it from 13 to 12.
+- `H_OFFSET`: Adjusts the rounded font height in logical units. For example, `H_OFFSET=-1` subtracts one unit.
 - `WIDTH`: Sets the width of controls and dialog boxes as a percentage.
 - `HEIGHT`: Sets the height of controls and dialog boxes as a percentage.
 
 ### Actual font sizes
 
-I checked the actual font sizes in the original Japanese version by retrieving the font handle using the WM_GETFONT message and examining the `lfHeight` member of the [LOGFONT structure](https://learn.microsoft.com/en-us/windows/win32/api/wingdi/ns-wingdi-logfontw) using the GetObject function.
-If you want to check them with a GUI tool, I recommend [Window Detective](https://windowdetective.sourceforge.io/).
+To check the font sizes in the original Japanese version, I retrieved the font handle using the WM_GETFONT message, then called the GetObject function to read `lfHeight` from the [LOGFONT structure](https://learn.microsoft.com/en-us/windows/win32/api/wingdi/ns-wingdi-logfontw).
+If you prefer a GUI tool, I recommend [Window Detective](https://windowdetective.sourceforge.io/).
 
-The `lfHeight` value represents the font height in logical units, not points. Since the editor uses negative values, the font size in points can be calculated using the following formula at 96 DPI (100% display scaling), assuming the MM_TEXT mapping mode:
+The editor uses a negative `lfHeight` value to specify the character height in logical units.
 
 ```text
-Font Size (pt) = -lfHeight * 72 / 96
+height = round(SIZE * DPI / 720) + H_OFFSET
+scale = floor(DPI * globalScale * windowScale) / DPI
+lfHeight = -floor(height * scale)
+Font Size (pt) = -lfHeight * 72 / DPI
 ```
 
-The calculated heights aren't always rounded as expected. For example, both 10.44 and 10.4 result in an `lfHeight` of -11, while 8.4 results in -8. I haven't determined the exact rule.
+- `DPI`: The vertical DPI reported by Windows.
+- `globalScale`: The editor's global scaling factor. For example, `1.25` represents 125%.
+- `windowScale`: The per-window scaling factor.
 
-| Font Setting          | `SIZE` | `H_OFFSET` | Calculation                   | `lfHeight` | Actual Size |
-| :-------------------- | -----: | ---------: | :---------------------------- | ---------: | ----------: |
-| Meiryo UI (Bold)      |     87 |         -1 | (13 - 1) * (87 / 100) = 10.44 |        -11 |     8.25 pt |
-| Meiryo UI (Large)     |    100 |         -1 | (13 - 1) * (100 / 100) = 12   |        -12 |        9 pt |
-| Meiryo UI (Medium)    |     90 |         -1 | (13 - 1) * (90 / 100) = 10.8  |        -11 |     8.25 pt |
-| Meiryo UI (Small)     |     80 |         -1 | (13 - 1) * (80 / 100) = 9.6   |        -10 |      7.5 pt |
-| MS UI Gothic (Bold)   |     90 |          0 | 13 * (90 / 100) = 11.7        |        -12 |        9 pt |
-| MS UI Gothic (Large)  |    100 |          0 | 13 * (100 / 100) = 13         |        -13 |     9.75 pt |
-| MS UI Gothic (Medium) |     90 |          0 | 13 * (90 / 100) = 11.7        |        -12 |        9 pt |
-| MS UI Gothic (Small)  |     80 |          0 | 13 * (80 / 100) = 10.4        |        -11 |     8.25 pt |
-| Segoe UI (Bold)       |     85 |         -1 | (13 - 1) * (85 / 100) = 10.2  |        -10 |      7.5 pt |
-| Segoe UI (Large)      |    100 |         -1 | (13 - 1) * (100 / 100) = 12   |        -12 |        9 pt |
-| Segoe UI (Medium)     |     85 |         -1 | (13 - 1) * (85 / 100) = 10.2  |        -10 |      7.5 pt |
-| Segoe UI (Small)      |     70 |         -1 | (13 - 1) * (70 / 100) = 8.4   |         -8 |        6 pt |
+The expression `SIZE * DPI / 720` is a simplified form of `(SIZE / 10) * (DPI / 72)`. The editor rounds the result to the nearest logical unit (with ties rounded up) before adding `H_OFFSET`. `floor` rounds down to the nearest integer.
+
+The table assumes 96 DPI and the default setting of 100% for both global and per-window scaling.
+
+| Font Setting          | `SIZE` | `H_OFFSET` | Height Calculation          | `lfHeight` | Actual Size |
+| :-------------------- | -----: | ---------: | :-------------------------- | ---------: | ----------: |
+| Meiryo UI (Bold)      |     87 |         -1 | `round(87 * 96 / 720) - 1`  |        -11 |     8.25 pt |
+| Meiryo UI (Large)     |    100 |         -1 | `round(100 * 96 / 720) - 1` |        -12 |     9.00 pt |
+| Meiryo UI (Medium)    |     90 |         -1 | `round(90 * 96 / 720) - 1`  |        -11 |     8.25 pt |
+| Meiryo UI (Small)     |     80 |         -1 | `round(80 * 96 / 720) - 1`  |        -10 |     7.50 pt |
+| MS UI Gothic (Bold)   |     90 |          0 | `round(90 * 96 / 720)`      |        -12 |     9.00 pt |
+| MS UI Gothic (Large)  |    100 |          0 | `round(100 * 96 / 720)`     |        -13 |     9.75 pt |
+| MS UI Gothic (Medium) |     90 |          0 | `round(90 * 96 / 720)`      |        -12 |     9.00 pt |
+| MS UI Gothic (Small)  |     80 |          0 | `round(80 * 96 / 720)`      |        -11 |     8.25 pt |
+| Segoe UI (Bold)       |     85 |         -1 | `round(85 * 96 / 720) - 1`  |        -10 |     7.50 pt |
+| Segoe UI (Large)      |    100 |         -1 | `round(100 * 96 / 720) - 1` |        -12 |     9.00 pt |
+| Segoe UI (Medium)     |     85 |         -1 | `round(85 * 96 / 720) - 1`  |        -10 |     7.50 pt |
+| Segoe UI (Small)      |     70 |         -1 | `round(70 * 96 / 720) - 1`  |         -8 |     6.00 pt |
